@@ -1,0 +1,82 @@
+Onboarding Call Transcript - Summit Plumbing & Mechanical
+Account ID: ACC-005
+Date: 2024-02-01
+Participants: Clara Onboarding Specialist (Maya), Kevin Marsh (Co-Owner), Brian Marsh (Co-Owner)
+
+[Recording begins]
+
+Maya: Hi Kevin, hi Brian — ready to get Summit live?
+
+Kevin: Yep. Brian's here too since we split the on-call.
+
+Maya: Perfect. Company name?
+
+Kevin: "Summit Plumbing and Mechanical."
+
+Maya: Business hours — 7am to 4pm Mountain Time, Monday through Friday?
+
+Kevin: Correct. We also respond to calls on Saturday mornings kind of informally — but let's not put that in the system. Officially we're Monday through Friday.
+
+Maya: Understood — official hours only. Office address?
+
+Brian: 2240 South Trenton Way, Suite 105, Denver, Colorado 80231.
+
+Maya: Emergency definitions — burst pipe, active flooding, gas smell or suspected leak, sewer backup making facility unusable, no hot water at a restaurant or hotel. Anything to change?
+
+Kevin: Add "water heater failure at any medical facility." Clinics and dialysis centers need hot water — that's critical for them.
+
+Brian: And frozen pipe that's about to burst — if someone says their pipes are frozen and they can hear cracking, that's an emergency. Don't wait for it to actually burst.
+
+Kevin: Good one.
+
+Maya: Adding both. Final list: burst pipe or active flooding, gas smell or suspected leak, sewer backup making facility unusable, no hot water at restaurant or hotel, water heater failure at medical facility, frozen pipe in imminent burst risk. Confirmed?
+
+Kevin: That's right.
+
+Maya: Emergency routing — you said your cell numbers, which you didn't want shared in the demo.
+
+Kevin: Right. My cell is 720-555-0133. Try me first.
+
+Brian: And I'm backup — 720-555-0178.
+
+Maya: Transfer timeout?
+
+Kevin: Give me 40 seconds. I'm usually fast but sometimes I'm under a sink. Then try Brian for 40 seconds. If neither of us picks up — which basically never happens for a real emergency — tell them someone will call within 15 minutes. And log it with the word URGENT.
+
+Maya: 40 seconds each, 15-minute callback, log as URGENT. After-hours non-emergency?
+
+Brian: Collect their name, number, property address, and what's going on. Tell them we open at 7am and will call back first thing. If they describe something that sounds like it might become an emergency — like a slow drip that's getting worse — flag it for us so we can decide whether to call that night.
+
+Maya: So a judgment flag for "potentially escalating" situations?
+
+Brian: Yeah. We trust you to use common sense there.
+
+Maya: I'll make sure that logic is documented clearly. Jobber integration — you mentioned it's on the roadmap but not yet available?
+
+Kevin: Correct. For now, collect the info and we'll manually enter it in Jobber ourselves. Not ideal but workable.
+
+Maya: Understood — no auto-creation. What should Clara collect so your Jobber entry is easy?
+
+Kevin: Caller name, callback number, property address, type of issue, whether it's commercial or residential, and if they're an existing customer or new.
+
+Maya: Got it. Any other software or systems?
+
+Kevin: We use QuickBooks for billing but that doesn't need to connect.
+
+Maya: Noted. Greeting?
+
+Kevin: "Thank you for calling Summit Plumbing and Mechanical." Keep it plain.
+
+Maya: Any areas you don't serve?
+
+Brian: We cover Denver metro and about 50 miles out. Fort Collins is too far — if someone's calling from there we just tell them we don't cover that area and they should look for a local plumber.
+
+Maya: Got it. I'll add geographic scope. Reading back everything now...
+
+[Full readback — all items confirmed by Kevin and Brian]
+
+Maya: You'll be live in 3 business days. Welcome aboard.
+
+Kevin: Appreciate it.
+
+[Recording ends]

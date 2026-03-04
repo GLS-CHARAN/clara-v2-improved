@@ -1,0 +1,50 @@
+Demo Call Transcript - Guardian Alarm & Security
+Date: 2024-01-22
+Duration: 19 minutes
+Participants: Clara Sales Rep, Rachel Simmons (Owner, Guardian Alarm & Security)
+
+[Recording begins]
+
+Sales Rep: Hi Rachel, great to connect. Tell me about Guardian.
+
+Rachel: We're a security alarm company based in Phoenix, Arizona. We install and monitor commercial and residential alarm systems — burglar alarms, fire alarms, access control, camera systems. Been doing it for 11 years. We have about 1,200 active monitoring clients.
+
+Sales Rep: What's your biggest call handling challenge?
+
+Rachel: Two things. One is alarm activations — when an alarm goes off, the client calls us panicked and we need to respond fast and smart. Two is new customer inquiries — we get a lot of calls from people who want a quote, and those are getting lost after hours. Those are revenue calls and we're missing them.
+
+Sales Rep: When an alarm activation call comes in — what does the right response look like?
+
+Rachel: First, verify who's calling. Make sure it's the account holder or someone on their contact list. Then find out if it's a real event or an accidental trigger — false alarms cost our clients money with the city. If it's real, we dispatch and call police. If it's a false alarm, we help them reset.
+
+Sales Rep: So emergency versus non-emergency — how do you distinguish them?
+
+Rachel: If the caller says there's an intruder, smoke, or a fire — that's an emergency. If they accidentally triggered it leaving for work — not an emergency, just a false alarm process.
+
+Sales Rep: What are your business hours?
+
+Rachel: Office is open Monday through Friday, 8am to 6pm Mountain Time. Monitoring center is 24/7 but that's a separate system — Clara would be for the main phone line.
+
+Sales Rep: After hours, how should emergency calls route?
+
+Rachel: To our monitoring center directly. The number is 602-555-0188. They're staffed 24/7. Non-emergency after-hours calls — sales inquiries, billing questions — just take a message and we'll call back next morning.
+
+Sales Rep: Do you use any software we should know about?
+
+Rachel: We use a platform called Bold Group for our monitoring. It's pretty specialized — I don't think you'd integrate with it. But we also use regular Google Calendar for scheduling installs, and we track new leads in HubSpot.
+
+Sales Rep: Good to know. Can Clara push new lead info to HubSpot?
+
+Rachel: If it can, that would be amazing. Even just name, number, what they're looking for.
+
+Sales Rep: Absolutely possible. Let me show you the demo...
+
+[Demo — Clara handles an after-hours alarm activation call]
+
+Rachel: Okay it handled the verification question well. I like that it didn't just assume emergency. My concern is — what if the caller is really panicked and not thinking clearly?
+
+Sales Rep: Clara is trained to stay calm and guide even an emotional caller through the steps without overwhelming them.
+
+Rachel: That's what I needed to hear. Let's do onboarding.
+
+[Recording ends]

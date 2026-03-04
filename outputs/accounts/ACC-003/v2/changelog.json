@@ -1,0 +1,100 @@
+{
+  "account_id": "ACC-003",
+  "company_name": "Arctic HVAC Solutions",
+  "updated_at": "2026-03-04T21:43:19.568156Z",
+  "version_from": "v1",
+  "version_to": "v2",
+  "summary": "5 field(s) updated from onboarding. 2 previously unknown item(s) resolved.",
+  "changes": [
+    {
+      "field": "business_hours",
+      "old_value": {
+        "days": null,
+        "start": "7am",
+        "end": "5pm",
+        "timezone": "Central",
+        "holidays": []
+      },
+      "new_value": {
+        "days": null,
+        "start": "7am",
+        "end": "5pm",
+        "timezone": "Central",
+        "holidays": [
+          "Christmas",
+          "Thanksgiving",
+          "New Year"
+        ]
+      },
+      "reason": "Exact hours confirmed and locked during onboarding."
+    },
+    {
+      "field": "office_address",
+      "old_value": null,
+      "new_value": "3340 Nicollet Avenue, Minneapolis, Minnesota 55408",
+      "reason": "'office_address' was unknown from demo call — confirmed during onboarding."
+    },
+    {
+      "field": "emergency_definition",
+      "old_value": [
+        "Refrigeration failure at medical facility",
+        "Gas leak or suspected leak",
+        "Complete heating system failure",
+        "Complete cooling failure in server room"
+      ],
+      "new_value": [
+        "Refrigeration failure at medical facility",
+        "Gas leak or suspected leak",
+        "Complete heating system failure",
+        "Complete cooling failure in server room",
+        "Boiler failure"
+      ],
+      "reason": "Emergency triggers explicitly defined/expanded by client."
+    },
+    {
+      "field": "emergency_routing_rules",
+      "old_value": {
+        "primary_contact": null,
+        "primary_phone": null,
+        "backup_contact": null,
+        "backup_phone": null,
+        "transfer_timeout_seconds": null,
+        "order": [],
+        "fallback": null,
+        "callback_promise_minutes": null,
+        "special_instructions": []
+      },
+      "new_value": {
+        "primary_contact": null,
+        "primary_phone": "612-555-0244",
+        "backup_contact": null,
+        "backup_phone": "612-555-0244",
+        "transfer_timeout_seconds": 60,
+        "order": [],
+        "fallback": null,
+        "callback_promise_minutes": 20,
+        "special_instructions": []
+      },
+      "reason": "Routing contacts, phone numbers, and timeouts confirmed."
+    },
+    {
+      "field": "call_transfer_rules",
+      "old_value": {
+        "timeout_seconds": null,
+        "retries": null,
+        "fail_action": null
+      },
+      "new_value": {
+        "timeout_seconds": 60,
+        "retries": null,
+        "fail_action": null
+      },
+      "reason": "Transfer timeout and failure handling specified."
+    }
+  ],
+  "resolved_unknowns": [
+    "Primary emergency phone number not found in transcript",
+    "Office address not provided (expected at onboarding)"
+  ],
+  "remaining_unknowns": []
+}

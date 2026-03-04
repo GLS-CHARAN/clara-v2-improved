@@ -1,0 +1,74 @@
+Onboarding Call Transcript - ProTech Fire Protection
+Account ID: ACC-001
+Date: 2024-01-22
+Participants: Clara Onboarding Specialist (Maya), Tom Becker (Owner), Sarah Lin (Sprinkler Coordinator)
+
+[Recording begins]
+
+Maya: Hi Tom, hi Sarah — thanks for joining. This call is all about configuration. I'll go through each section and you just confirm or correct. Everything we nail down today goes live. Ready?
+
+Tom: Ready.
+
+Maya: Great. Business name as you want Clara to use it?
+
+Tom: "ProTech Fire Protection." That's it.
+
+Maya: Business hours — Monday through Friday, 8am to 5pm Eastern. Is that correct?
+
+Tom: Correct. We're closed on all federal holidays too, but let's not overcomplicate it — just use the standard weekday hours for now.
+
+Maya: Understood — weekday hours only. Office address?
+
+Tom: 1420 Scioto Drive, Suite 200, Columbus, Ohio 43215.
+
+Maya: Perfect. Now emergency definitions. From the demo you mentioned: sprinkler head discharge, fire alarm activation, suppression system activation, active fire. Anything to add or change?
+
+Tom: Add CO detector alarm. That's an emergency. And if someone describes visible smoke inside a building — emergency even without an alarm trigger.
+
+Sarah: And any report of a sprinkler that's been leaking for hours and they can't shut it off — that's emergency too.
+
+Maya: Got it. Final emergency list: sprinkler head discharge, fire alarm activation, suppression system activation, active fire, CO detector alarm, visible smoke inside building, uncontrolled sprinkler leak.
+
+Tom: That covers it.
+
+Maya: Emergency routing. Primary contact for after-hours emergencies?
+
+Tom: Primary is 614-555-0182. That's the on-call rotation number — it forwards to whoever is on that week.
+
+Maya: And backup?
+
+Tom: Backup is 614-555-0199. That's Dave Hensley, our dispatch supervisor. He's always reachable.
+
+Maya: Transfer timeout — how long before trying backup?
+
+Tom: 45 seconds on primary. If no answer, go to Dave. If Dave doesn't pick up in 45 seconds, tell the caller that someone from our team will call them back within 15 minutes, and make sure it's logged.
+
+Maya: 45 seconds each, 15-minute callback commitment. Got it. Now ServiceTrade integration constraints — you mentioned sprinkler jobs need manual approval.
+
+Sarah: That's my department. Never auto-create sprinkler work orders in ServiceTrade. I review every single one — we've had jobs where a landlord calls but we need the property owner's sign-off. It's a liability thing. All other job types — extinguisher service, alarm inspection, suppression maintenance, general fire safety — those can auto-create.
+
+Maya: Noted: sprinkler jobs require Sarah's manual approval. All others auto-create. Any other system?
+
+Tom: We also want after-hours non-emergency caller info to sync to HubSpot. Name, number, what they called about, timestamp.
+
+Maya: HubSpot sync for non-emergency after-hours calls. Done. What should Clara tell a non-emergency caller about when to expect a callback?
+
+Tom: Next business day by noon. That's our commitment.
+
+Maya: And for the greeting — any specific wording you want?
+
+Tom: "Thank you for calling ProTech Fire Protection." Keep it simple.
+
+Maya: Perfect. Last thing — if someone calls and it's clearly not your service area or a wrong number, how should Clara handle that?
+
+Tom: Just politely let them know they may have the wrong number and wish them well. Don't try to help with something we can't do.
+
+Maya: Got it. I think we have everything. Let me read back the full config for confirmation...
+
+[Full readback — all items confirmed correct by Tom and Sarah]
+
+Maya: You'll be live within 3 business days.
+
+Tom: Great. Thanks Maya.
+
+[Recording ends]

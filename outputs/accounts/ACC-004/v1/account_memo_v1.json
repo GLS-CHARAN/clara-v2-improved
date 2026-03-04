@@ -1,0 +1,69 @@
+{
+  "account_id": "ACC-004",
+  "company_name": "Guardian Alarm & Security",
+  "business_hours": {
+    "days": null,
+    "start": "8am",
+    "end": "6pm",
+    "timezone": "Mountain",
+    "holidays": []
+  },
+  "office_address": null,
+  "services_supported": [
+    "Access Control",
+    "Camera Systems",
+    "Fire Alarm",
+    "Alarm Systems",
+    "Monitoring Services"
+  ],
+  "emergency_definition": [
+    "Fire alarm activation",
+    "Intruder or burglary in progress",
+    "Visible smoke"
+  ],
+  "emergency_routing_rules": {
+    "primary_contact": null,
+    "primary_phone": "602-555-0188",
+    "backup_contact": null,
+    "backup_phone": null,
+    "transfer_timeout_seconds": null,
+    "order": [],
+    "fallback": null,
+    "callback_promise_minutes": null,
+    "special_instructions": []
+  },
+  "non_emergency_routing_rules": {
+    "description": null,
+    "collect": [
+      "name",
+      "callback number",
+      "issue description"
+    ],
+    "callback_promise": null
+  },
+  "call_transfer_rules": {
+    "timeout_seconds": null,
+    "retries": null,
+    "fail_action": null
+  },
+  "caller_verification": "Ask for account password or last 4 digits of account number. Proceed regardless — verification is for false alarm logging only, never a barrier.",
+  "integration_constraints": [
+    "Sync non-emergency after-hours caller info to HubSpot"
+  ],
+  "crm_systems": [
+    "Google Calendar",
+    "HubSpot",
+    "Bold Group"
+  ],
+  "after_hours_flow_summary": null,
+  "office_hours_flow_summary": null,
+  "geographic_service_area": null,
+  "special_rules": [],
+  "questions_or_unknowns": [
+    "Office address not provided (expected at onboarding)"
+  ],
+  "notes": "Extracted via rule-based fallback. Set GROQ_API_KEY for accurate LLM extraction.",
+  "source": "demo",
+  "version": "v1",
+  "created_at": "2026-03-04T21:43:19.547456Z"
+}

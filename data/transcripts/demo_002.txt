@@ -1,0 +1,46 @@
+Demo Call Transcript - Apex Electrical Services
+Date: 2024-01-18
+Duration: 21 minutes
+Participants: Clara Sales Rep, Linda Cho (Operations Director, Apex Electrical)
+
+[Recording begins]
+
+Sales Rep: Hi Linda, welcome. Tell me about Apex Electrical — what does your operation look like?
+
+Linda: We're a commercial electrical contractor based in Dallas, Texas. We serve industrial clients mostly — factories, distribution centers, some big retail chains. We have about 45 field technicians. We do maintenance contracts, emergency electrical work, new installs, and equipment commissioning.
+
+Sales Rep: What's driving your interest in automating inbound calls?
+
+Linda: Two things. First, emergency calls sometimes hit voicemail because our dispatcher is on another line. We've had a customer lose a whole production shift because nobody picked up fast enough — that was a bad day. Second, we need better triage information upfront. Right now callers just say "I have a problem" and we don't know if it's a real emergency or someone asking about a quote.
+
+Sales Rep: What counts as an electrical emergency in your world?
+
+Linda: Power outage at an active facility. Sparking or burning smell near equipment. Panel or switchgear issues. Generator failure while a facility is running. Arc flash incidents. Basically anything that shuts down operations or creates a fire or safety risk.
+
+Sales Rep: And your hours?
+
+Linda: Our office is staffed Monday through Friday, 7am to 6pm Central. But our emergency line is genuinely 24/7 — we have techs on rotation around the clock.
+
+Sales Rep: How does after-hours emergency routing work?
+
+Linda: We have a 24/7 emergency dispatch line, it's 972-555-0147. That's always monitored. There's a backup tech number too but I don't have it in front of me — I'll have that for onboarding.
+
+Sales Rep: No problem. Do you use service management software?
+
+Linda: ServiceTitan. All our dispatch runs through it. Auto-creating jobs is fine for us — we just need the job type tagged correctly. Emergency jobs need to be flagged as priority, standard service calls are normal queue.
+
+Sales Rep: Any geographic limitations — areas you don't serve?
+
+Linda: We cover the Dallas-Fort Worth metro and about 100 miles out. We don't take calls from Austin or Houston — if someone's calling from there it's probably a wrong number or someone who found us online by mistake.
+
+Sales Rep: Smart. Clara can handle that gracefully. Let me show you a live call...
+
+[Demo interaction — Clara handles a power outage emergency call]
+
+Linda: That was really good. The way it immediately asked for the site address — that's exactly right. Our techs need that before they even pick up the phone.
+
+Sales Rep: Exactly. Clara knows to collect location for dispatch before anything else.
+
+Linda: I'm sold. Let me loop in my operations director and we'll schedule onboarding.
+
+[Recording ends]

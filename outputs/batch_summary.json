@@ -1,0 +1,42 @@
+{
+  "run_at": "2026-03-04T21:43:19.587821Z",
+  "demo_files_processed": 5,
+  "onboarding_files_processed": 5,
+  "accounts": {
+    "ACC-001": {
+      "company": "ProTech Fire Protection",
+      "v1": true,
+      "v2": true,
+      "v1_unknowns": 2,
+      "v2_changes": 6
+    },
+    "ACC-002": {
+      "company": "Apex Electrical Services",
+      "v1": true,
+      "v2": true,
+      "v1_unknowns": 1,
+      "v2_changes": 7
+    },
+    "ACC-003": {
+      "company": "Arctic HVAC Solutions",
+      "v1": true,
+      "v2": true,
+      "v1_unknowns": 2,
+      "v2_changes": 5
+    },
+    "ACC-004": {
+      "company": "Guardian Alarm & Security",
+      "v1": true,
+      "v2": true,
+      "v1_unknowns": 1,
+      "v2_changes": 5
+    },
+    "ACC-005": {
+      "company": "Summit Plumbing & Mechanical",
+      "v1": true,
+      "v2": true,
+      "v1_unknowns": 2,
+      "v2_changes": 7
+    }
+  }
+}

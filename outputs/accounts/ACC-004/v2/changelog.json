@@ -1,0 +1,84 @@
+{
+  "account_id": "ACC-004",
+  "company_name": "Guardian Alarm & Security",
+  "updated_at": "2026-03-04T21:43:19.571716Z",
+  "version_from": "v1",
+  "version_to": "v2",
+  "summary": "5 field(s) updated from onboarding. 1 previously unknown item(s) resolved.",
+  "changes": [
+    {
+      "field": "office_address",
+      "old_value": null,
+      "new_value": "4500 East Camelback Road, Suite 150, Phoenix, Arizona 85018",
+      "reason": "'office_address' was unknown from demo call — confirmed during onboarding."
+    },
+    {
+      "field": "emergency_definition",
+      "old_value": [
+        "Fire alarm activation",
+        "Intruder or burglary in progress",
+        "Visible smoke"
+      ],
+      "new_value": [
+        "Fire alarm activation",
+        "Intruder or burglary in progress",
+        "Visible smoke",
+        "CO alarm activation",
+        "Panic button triggered"
+      ],
+      "reason": "Emergency triggers explicitly defined/expanded by client."
+    },
+    {
+      "field": "emergency_routing_rules",
+      "old_value": {
+        "primary_contact": null,
+        "primary_phone": "602-555-0188",
+        "backup_contact": null,
+        "backup_phone": null,
+        "transfer_timeout_seconds": null,
+        "order": [],
+        "fallback": null,
+        "callback_promise_minutes": null,
+        "special_instructions": []
+      },
+      "new_value": {
+        "primary_contact": null,
+        "primary_phone": "602-555-0188",
+        "backup_contact": null,
+        "backup_phone": "602-555-0188",
+        "transfer_timeout_seconds": 20,
+        "order": [],
+        "fallback": null,
+        "callback_promise_minutes": null,
+        "special_instructions": []
+      },
+      "reason": "Routing contacts, phone numbers, and timeouts confirmed."
+    },
+    {
+      "field": "call_transfer_rules",
+      "old_value": {
+        "timeout_seconds": null,
+        "retries": null,
+        "fail_action": null
+      },
+      "new_value": {
+        "timeout_seconds": 20,
+        "retries": null,
+        "fail_action": null
+      },
+      "reason": "Transfer timeout and failure handling specified."
+    },
+    {
+      "field": "special_rules",
+      "old_value": [],
+      "new_value": [
+        "For panic button or intruder calls: tell caller to call 911 immediately before transfer"
+      ],
+      "reason": "'special_rules' was unknown from demo call — confirmed during onboarding."
+    }
+  ],
+  "resolved_unknowns": [
+    "Office address not provided (expected at onboarding)"
+  ],
+  "remaining_unknowns": []
+}

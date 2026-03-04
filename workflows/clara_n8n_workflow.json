@@ -1,0 +1,217 @@
+{
+  "name": "Clara AI — Demo + Onboarding Pipeline",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "pipeline-a",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "webhook-a",
+      "name": "Webhook: Pipeline A (Demo Call)",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 1,
+      "position": [200, 300],
+      "notes": "POST /webhook/pipeline-a  body: { account_id, transcript_text }"
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "pipeline-b",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "webhook-b",
+      "name": "Webhook: Pipeline B (Onboarding)",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 1,
+      "position": [200, 500],
+      "notes": "POST /webhook/pipeline-b  body: { account_id, transcript_text }"
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "batch",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "webhook-batch",
+      "name": "Webhook: Batch Run",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 1,
+      "position": [200, 700],
+      "notes": "POST /webhook/batch  body: { transcripts_dir? }"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.groq.com/openai/v1/chat/completions",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "Content-Type", "value": "application/json" },
+            { "name": "Authorization", "value": "={{ 'Bearer ' + $env.GROQ_API_KEY }}" }
+          ]
+        },
+        "sendBody": true,
+        "contentType": "json",
+        "body": {
+          "model": "llama-3.3-70b-versatile",
+          "temperature": 0.1,
+          "max_tokens": 2000,
+          "messages": [
+            {
+              "role": "system",
+              "content": "You are a structured data extraction engine for Clara Answers. Extract operational config from call transcripts. Return ONLY valid JSON matching the account memo schema. Never invent facts."
+            },
+            {
+              "role": "user",
+              "content": "={{ 'Extract account memo JSON from this DEMO transcript. account_id: ' + $json.account_id + '\\n\\nTRANSCRIPT:\\n' + $json.transcript_text }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "groq-extract-a",
+      "name": "Groq: Extract Demo Memo",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4,
+      "position": [500, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.groq.com/openai/v1/chat/completions",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "Content-Type", "value": "application/json" },
+            { "name": "Authorization", "value": "={{ 'Bearer ' + $env.GROQ_API_KEY }}" }
+          ]
+        },
+        "sendBody": true,
+        "contentType": "json",
+        "body": {
+          "model": "llama-3.3-70b-versatile",
+          "temperature": 0.1,
+          "max_tokens": 2000,
+          "messages": [
+            {
+              "role": "system",
+              "content": "You are a structured data extraction engine for Clara Answers. Extract operational config from ONBOARDING call transcripts. These are production-precision calls — extract all confirmed details. Return ONLY valid JSON."
+            },
+            {
+              "role": "user",
+              "content": "={{ 'Extract account memo JSON from this ONBOARDING transcript. account_id: ' + $json.account_id + '\\n\\nTRANSCRIPT:\\n' + $json.transcript_text }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "groq-extract-b",
+      "name": "Groq: Extract Onboarding Updates",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4,
+      "position": [500, 500]
+    },
+    {
+      "parameters": {
+        "command": "={{ 'cd /app && python3 scripts/pipeline_a.py --stdin ' + $json.account_id }}",
+        "stdin": "={{ $json.transcript_text }}"
+      },
+      "id": "pipeline-a-exec",
+      "name": "Execute: Pipeline A",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [800, 300],
+      "notes": "Runs extractor → prompt_generator → storage.save_v1 → log_task"
+    },
+    {
+      "parameters": {
+        "command": "={{ 'cd /app && python3 scripts/pipeline_b.py --stdin ' + $json.account_id }}",
+        "stdin": "={{ $json.transcript_text }}"
+      },
+      "id": "pipeline-b-exec",
+      "name": "Execute: Pipeline B",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [800, 500],
+      "notes": "Loads v1 → merger → versioning → storage.save_v2 → log_task"
+    },
+    {
+      "parameters": {
+        "command": "cd /app && python3 run_all.py data/transcripts 2>&1"
+      },
+      "id": "batch-exec",
+      "name": "Execute: Batch Run All",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [800, 700],
+      "notes": "Runs all 5 demo + 5 onboarding files sequentially"
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ { status: 'success', account_id: $json.account_id, version: 'v1', message: 'Pipeline A complete — v1 assets saved' } }}"
+      },
+      "id": "respond-a",
+      "name": "Respond: Pipeline A OK",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1,
+      "position": [1100, 300]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ { status: 'success', account_id: $json.account_id, version: 'v2', message: 'Pipeline B complete — v2 assets + changelog saved' } }}"
+      },
+      "id": "respond-b",
+      "name": "Respond: Pipeline B OK",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1,
+      "position": [1100, 500]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ { status: 'success', message: 'Batch run complete — see outputs/batch_summary.json' } }}"
+      },
+      "id": "respond-batch",
+      "name": "Respond: Batch OK",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1,
+      "position": [1100, 700]
+    }
+  ],
+  "connections": {
+    "Webhook: Pipeline A (Demo Call)": {
+      "main": [[ { "node": "Execute: Pipeline A", "type": "main", "index": 0 } ]]
+    },
+    "Webhook: Pipeline B (Onboarding)": {
+      "main": [[ { "node": "Execute: Pipeline B", "type": "main", "index": 0 } ]]
+    },
+    "Webhook: Batch Run": {
+      "main": [[ { "node": "Execute: Batch Run All", "type": "main", "index": 0 } ]]
+    },
+    "Execute: Pipeline A": {
+      "main": [[ { "node": "Respond: Pipeline A OK", "type": "main", "index": 0 } ]]
+    },
+    "Execute: Pipeline B": {
+      "main": [[ { "node": "Respond: Pipeline B OK", "type": "main", "index": 0 } ]]
+    },
+    "Execute: Batch Run All": {
+      "main": [[ { "node": "Respond: Batch OK", "type": "main", "index": 0 } ]]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "saveManualExecutions": true,
+    "callerPolicy": "workflowsFromSameOwner"
+  },
+  "staticData": null,
+  "tags": ["clara-ai", "pipeline"],
+  "meta": {
+    "description": "Clara AI onboarding automation pipeline. Webhook-triggered: Pipeline A (demo→v1), Pipeline B (onboarding→v2), Batch (all 10 files)."
+  }
+}

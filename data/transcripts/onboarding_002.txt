@@ -1,0 +1,80 @@
+Onboarding Call Transcript - Apex Electrical Services
+Account ID: ACC-002
+Date: 2024-01-26
+Participants: Clara Onboarding Specialist (Maya), Linda Cho (Operations Director), James Okafor (Senior Technician Lead)
+
+[Recording begins]
+
+Maya: Hi Linda, hi James. Ready to lock in your configuration?
+
+Linda: Let's do it.
+
+Maya: Company name as Clara should say it?
+
+Linda: "Apex Electrical Services."
+
+Maya: Business hours — 7am to 6pm Central, Monday through Friday?
+
+Linda: Confirmed. Add that we're closed on major holidays — Thanksgiving, Christmas, New Year's Day, Fourth of July, Labor Day.
+
+Maya: Noted. Office address?
+
+Linda: 8900 LBJ Freeway, Suite 400, Dallas, Texas 75243.
+
+Maya: Emergency definitions. From the demo: power outage at an active facility, sparking or burning smell, panel or switchgear issues, generator failure, arc flash incident. Anything to update?
+
+Linda: Add "smoke coming from electrical panel" as a separate item — distinct from general burning smell. And "elevator failure trapping occupants" — that's electrical and it's an emergency for our hospital and office building clients.
+
+James: Also water intrusion into an electrical room. That's an immediate safety hazard.
+
+Maya: Adding those three. Final emergency list: power outage at active facility, sparking or burning smell near equipment, smoke from electrical panel, panel or switchgear issues, generator failure during operation, arc flash incident, elevator failure trapping occupants, water intrusion into electrical room.
+
+Linda: That's correct.
+
+Maya: Emergency routing — primary number?
+
+Linda: 972-555-0147. That's our 24/7 emergency dispatch line. It's always staffed.
+
+Maya: Backup?
+
+James: That's me — 972-555-0203. If the main line somehow doesn't pick up, try me.
+
+Maya: Transfer timeout?
+
+Linda: 30 seconds on primary. Then 30 seconds on James. If both fail — and I mean, that almost never happens — tell the caller someone will call back in 10 minutes. We're faster than most.
+
+Maya: 30 seconds each, 10-minute callback promise. ServiceTitan — you wanted emergency jobs tagged as PRIORITY-EMERGENCY and standard service as STANDARD?
+
+Linda: Yes, exactly. That tag controls the queue sorting in our dispatch screen.
+
+James: And if someone calls about a new installation quote — that's not a service call at all. Clara should collect their info and tell them our sales team will follow up. Don't create a job for those.
+
+Maya: So three categories: emergency (create job, tag PRIORITY-EMERGENCY), standard service (create job, tag STANDARD), and new installation inquiry (collect info, route to sales, no job created).
+
+Linda: Exactly right.
+
+Maya: What should Clara collect for a non-emergency after-hours call?
+
+Linda: Name, callback number, site address, brief description of the issue. Tell them we'll follow up by 8am next business day.
+
+Maya: Geographic service area — you mentioned DFW and 100 miles out. Should Clara ask where they're calling from?
+
+Linda: Only if it's unclear from the conversation. We get occasional calls from Houston and Austin — just tell them we don't service that area and suggest they call a local provider.
+
+Maya: Greeting preference?
+
+Linda: "Thank you for calling Apex Electrical Services." Clean and direct.
+
+Maya: Any CRM other than ServiceTitan?
+
+Linda: No, ServiceTitan is our only system.
+
+Maya: I think we've covered everything. Reading back full config...
+
+[Full readback — confirmed by Linda and James]
+
+Maya: You'll be live in 3 business days.
+
+Linda: Perfect. Thanks.
+
+[Recording ends]

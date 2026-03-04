@@ -1,0 +1,136 @@
+{
+  "account_id": "ACC-002",
+  "company_name": "Apex Electrical Services",
+  "updated_at": "2026-03-04T21:43:19.561420Z",
+  "version_from": "v1",
+  "version_to": "v2",
+  "summary": "7 field(s) updated from onboarding. 1 previously unknown item(s) resolved.",
+  "changes": [
+    {
+      "field": "business_hours",
+      "old_value": {
+        "days": null,
+        "start": "7am",
+        "end": "6pm",
+        "timezone": "Central",
+        "holidays": []
+      },
+      "new_value": {
+        "days": null,
+        "start": "7am",
+        "end": "6pm",
+        "timezone": "Central",
+        "holidays": [
+          "Christmas",
+          "Thanksgiving",
+          "New Year",
+          "Labor Day",
+          "Fourth of July"
+        ]
+      },
+      "reason": "Exact hours confirmed and locked during onboarding."
+    },
+    {
+      "field": "office_address",
+      "old_value": null,
+      "new_value": "8900 LBJ Freeway, Suite 400, Dallas, Texas 75243",
+      "reason": "'office_address' was unknown from demo call — confirmed during onboarding."
+    },
+    {
+      "field": "emergency_definition",
+      "old_value": [
+        "Power outage at active facility",
+        "Arc flash incident",
+        "Sparking or burning smell",
+        "Generator failure during operation"
+      ],
+      "new_value": [
+        "Power outage at active facility",
+        "Arc flash incident",
+        "Sparking or burning smell",
+        "Generator failure during operation",
+        "Water intrusion into electrical room",
+        "Visible smoke",
+        "Elevator failure trapping occupants"
+      ],
+      "reason": "Emergency triggers explicitly defined/expanded by client."
+    },
+    {
+      "field": "emergency_routing_rules",
+      "old_value": {
+        "primary_contact": null,
+        "primary_phone": "972-555-0147",
+        "backup_contact": null,
+        "backup_phone": null,
+        "transfer_timeout_seconds": null,
+        "order": [],
+        "fallback": null,
+        "callback_promise_minutes": null,
+        "special_instructions": []
+      },
+      "new_value": {
+        "primary_contact": null,
+        "primary_phone": "972-555-0147",
+        "backup_contact": null,
+        "backup_phone": "972-555-0203",
+        "transfer_timeout_seconds": 30,
+        "order": [],
+        "fallback": null,
+        "callback_promise_minutes": 10,
+        "special_instructions": []
+      },
+      "reason": "Routing contacts, phone numbers, and timeouts confirmed."
+    },
+    {
+      "field": "non_emergency_routing_rules",
+      "old_value": {
+        "description": null,
+        "collect": [
+          "name",
+          "callback number",
+          "issue description"
+        ],
+        "callback_promise": null
+      },
+      "new_value": {
+        "description": null,
+        "collect": [
+          "name",
+          "callback number",
+          "issue description"
+        ],
+        "callback_promise": "the next business day by 8am"
+      },
+      "reason": "Non-emergency handling procedure confirmed."
+    },
+    {
+      "field": "call_transfer_rules",
+      "old_value": {
+        "timeout_seconds": null,
+        "retries": null,
+        "fail_action": null
+      },
+      "new_value": {
+        "timeout_seconds": 30,
+        "retries": null,
+        "fail_action": null
+      },
+      "reason": "Transfer timeout and failure handling specified."
+    },
+    {
+      "field": "integration_constraints",
+      "old_value": [
+        "Tag standard service jobs as STANDARD in ServiceTitan"
+      ],
+      "new_value": [
+        "Tag standard service jobs as STANDARD in ServiceTitan",
+        "Tag emergency jobs as PRIORITY-EMERGENCY in ServiceTitan"
+      ],
+      "reason": "Integration rules confirmed (e.g. job creation constraints)."
+    }
+  ],
+  "resolved_unknowns": [
+    "Office address not provided (expected at onboarding)"
+  ],
+  "remaining_unknowns": []
+}

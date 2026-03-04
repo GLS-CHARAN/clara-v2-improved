@@ -1,0 +1,10 @@
+# Clara AI Pipeline — Python Dependencies
+# Zero external dependencies required.
+# Uses Python 3.8+ standard library only:
+#   json, urllib, pathlib, re, datetime, uuid, copy
+#
+# Python >= 3.8 required.
+
+# Optional: local Whisper transcription (if you have audio files, not transcripts)
+# Uncomment and run: pip install openai-whisper
+# openai-whisper

@@ -1,0 +1,50 @@
+Demo Call Transcript - Summit Plumbing & Mechanical
+Date: 2024-01-25
+Duration: 14 minutes
+Participants: Clara Sales Rep, Kevin Marsh (Co-Owner, Summit Plumbing & Mechanical)
+
+[Recording begins]
+
+Sales Rep: Hi Kevin, tell me about Summit Plumbing.
+
+Kevin: We're a commercial plumbing and mechanical contractor based out of Denver, Colorado. We do plumbing, gas line work, backflow testing, and some light mechanical — basically anything involving pipes. Clients are mostly property management companies, restaurants, hotels, small hospitals.
+
+Sales Rep: What's the business problem you're hoping to solve?
+
+Kevin: Missed calls, plain and simple. We're a small shop — me, my brother, and eight techs. Nobody's sitting at a phone all day. Calls go to voicemail, people hang up and call someone else. And after hours, we don't have anyone answering at all except for real emergencies, and even those are hit or miss.
+
+Sales Rep: What qualifies as an emergency for you?
+
+Kevin: Burst pipe or active flooding. Gas line smell or suspected leak. Sewer backup where the facility is unusable. No hot water at a restaurant or hotel — those are operationally dead without it. Basically anything that shuts down a business or has active water or gas flowing where it shouldn't be.
+
+Sales Rep: What are your operating hours?
+
+Kevin: We're officially 7am to 4pm Mountain Time, Monday through Friday. But honestly we answer when we can outside those hours too. It's just inconsistent.
+
+Sales Rep: For a real emergency after hours, what should happen?
+
+Kevin: Call my cell. If I don't pick up, call my brother's cell. We're both always on for emergencies. I'll give you those numbers in onboarding — I don't want them just floating around.
+
+Sales Rep: Completely understood. And non-emergency after hours?
+
+Kevin: Take a message, tell them we open at 7am. Or if they can leave a description of what's wrong, we can call back first thing.
+
+Sales Rep: Do you use any job management software?
+
+Kevin: We use Jobber. It's pretty good for us — scheduling, invoicing, the whole thing. We'd want jobs created in Jobber automatically if possible.
+
+Sales Rep: Jobber integrations are on our roadmap. For now we can collect the info and your team enters it. Let me show you how the call flow works...
+
+[Demo — Clara handles a burst pipe emergency call at 11pm]
+
+Kevin: Yeah, that works. Simple, to the point. My clients aren't going to be impressed by fancy — they just need someone to answer and not waste their time.
+
+Sales Rep: That's exactly what Clara is built for.
+
+Kevin: What's the setup time?
+
+Sales Rep: About a week from signed agreement to live.
+
+Kevin: Let's get it done.
+
+[Recording ends]

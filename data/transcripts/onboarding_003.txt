@@ -1,0 +1,76 @@
+Onboarding Call Transcript - Arctic HVAC Solutions
+Account ID: ACC-003
+Date: 2024-01-28
+Participants: Clara Onboarding Specialist (Raj), Dave Okonkwo (General Manager), Patricia Voss (Office Manager)
+
+[Recording begins]
+
+Raj: Hi Dave, hi Patricia — let's get Arctic HVAC configured. I'll go section by section.
+
+Dave: Go for it.
+
+Raj: Company name for Clara?
+
+Dave: "Arctic HVAC Solutions."
+
+Raj: Business hours — 7am to 5pm Central, Monday through Friday?
+
+Dave: Yes. And we are fully closed on Christmas Eve, Christmas Day, New Year's Day, and Thanksgiving Day. Those are total blackout days — even emergency calls should be told that our emergency line may have delays.
+
+Raj: Noted — holiday blackout days flagged. Office address?
+
+Patricia: 3340 Nicollet Avenue, Minneapolis, Minnesota 55408.
+
+Raj: Emergency definitions — heating failure when temps below 32°F, refrigeration failure at medical facility, cooling failure in server room, gas leak near HVAC. Anything to revise?
+
+Dave: Add "complete heating system failure at any occupied building." Not just when it's below freezing — if a system is fully dead in a building with people, that's an emergency regardless of outdoor temperature in shoulder seasons.
+
+Patricia: And boiler failure at a multi-unit residential building. We have a few condo associations on contract — if a boiler goes down in February, you have 50 families with no heat.
+
+Dave: Yes, add that.
+
+Raj: Updated emergencies: complete heating system failure in occupied building, boiler failure at multi-unit residential, refrigeration failure at medical facility, complete cooling failure in server room, gas leak near HVAC equipment. Confirmed?
+
+Dave: Confirmed.
+
+Raj: Now emergency routing — you mentioned the on-call number rotates weekly. How do you want to handle that?
+
+Dave: So the way it works — every Monday morning, Patricia updates the on-call number in our system. What we need is a way to feed that weekly number to Clara.
+
+Raj: Best option for now: we set a primary on-call number that you update in the Clara dashboard each Monday. We'll give you direct access to that field. What's the number this week?
+
+Patricia: This week it's Mike, he's at 612-555-0244.
+
+Raj: Got it — 612-555-0244 as the current on-call. You'll update that weekly. Backup if primary doesn't answer?
+
+Dave: 612-555-0311. That's me. I'm always reachable for real emergencies.
+
+Raj: Transfer timeout?
+
+Dave: Try on-call for 60 seconds. It can take a minute to answer if they're in the field. Then try me for 60 seconds. If neither of us picks up — which is rare — tell the caller someone will call back within 20 minutes and log it as urgent.
+
+Raj: 60 seconds each, 20-minute callback. ServiceTrade — you prefer manual review of all job creation?
+
+Patricia: Yes. I review and create all work orders. Clara should just collect the caller's info, what's wrong, and the property address, and I'll handle the rest when I get in.
+
+Dave: During business hours that's fine — Patricia creates the job. After hours for emergencies, the on-call tech creates it directly. So we don't need any auto-creation at all.
+
+Raj: Understood — no auto-creation. Clara collects info and logs it. What should Clara tell a non-emergency after-hours caller?
+
+Dave: Tell them we'll call back the next business morning by 9am. Don't promise same-day for non-emergency — we've had issues with that expectation.
+
+Raj: Any other integrations?
+
+Patricia: We use Google Calendar for scheduling. I don't think Clara needs to touch it, but it's good to know.
+
+Raj: Noted as FYI. Greeting?
+
+Dave: "Thank you for calling Arctic HVAC Solutions, this is Clara. How can I help you?"
+
+Raj: Perfect. Reading back full config for confirmation...
+
+[Full readback — all items confirmed]
+
+Raj: You're set. Live in 3 business days.
+
+[Recording ends]

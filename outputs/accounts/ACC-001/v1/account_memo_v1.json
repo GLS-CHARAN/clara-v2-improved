@@ -1,0 +1,71 @@
+{
+  "account_id": "ACC-001",
+  "company_name": "ProTech Fire Protection",
+  "business_hours": {
+    "days": null,
+    "start": "8am",
+    "end": "5pm",
+    "timezone": "Eastern",
+    "holidays": []
+  },
+  "office_address": null,
+  "services_supported": [
+    "Fire Suppression",
+    "Fire Extinguisher",
+    "Inspections",
+    "Fire Alarm",
+    "Sprinkler Systems",
+    "Alarm Systems"
+  ],
+  "emergency_definition": [
+    "Suppression system activation",
+    "Fire alarm activation",
+    "Sprinkler discharge/activation"
+  ],
+  "emergency_routing_rules": {
+    "primary_contact": null,
+    "primary_phone": null,
+    "backup_contact": null,
+    "backup_phone": null,
+    "transfer_timeout_seconds": null,
+    "order": [],
+    "fallback": null,
+    "callback_promise_minutes": 15,
+    "special_instructions": []
+  },
+  "non_emergency_routing_rules": {
+    "description": null,
+    "collect": [
+      "name",
+      "callback number",
+      "issue description"
+    ],
+    "callback_promise": "the next business day"
+  },
+  "call_transfer_rules": {
+    "timeout_seconds": null,
+    "retries": null,
+    "fail_action": null
+  },
+  "caller_verification": null,
+  "integration_constraints": [
+    "Never auto-create sprinkler work orders in ServiceTrade — requires manual review"
+  ],
+  "crm_systems": [
+    "ServiceTrade"
+  ],
+  "after_hours_flow_summary": null,
+  "office_hours_flow_summary": null,
+  "geographic_service_area": null,
+  "special_rules": [
+    "On-call number rotates weekly — update primary number in Clara dashboard every Monday"
+  ],
+  "questions_or_unknowns": [
+    "Primary emergency phone number not found in transcript",
+    "Office address not provided (expected at onboarding)"
+  ],
+  "notes": "Extracted via rule-based fallback. Set GROQ_API_KEY for accurate LLM extraction.",
+  "source": "demo",
+  "version": "v1",
+  "created_at": "2026-03-04T21:43:19.530092Z"
+}

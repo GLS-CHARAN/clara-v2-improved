@@ -1,0 +1,124 @@
+{
+  "account_id": "ACC-005",
+  "company_name": "Summit Plumbing & Mechanical",
+  "business_hours": {
+    "days": null,
+    "start": "7am",
+    "end": "4pm",
+    "timezone": "Mountain",
+    "holidays": []
+  },
+  "office_address": "2240 South Trenton Way, Suite 105, Denver, Colorado 80231",
+  "services_supported": [
+    "Gas Line",
+    "Plumbing",
+    "Mechanical Services",
+    "Backflow Testing"
+  ],
+  "emergency_definition": [
+    "Burst pipe",
+    "Active flooding",
+    "Sewer backup making facility unusable",
+    "No hot water at restaurant or hotel",
+    "Frozen pipe in imminent burst risk",
+    "Gas smell or suspected leak",
+    "Water heater failure at medical facility"
+  ],
+  "emergency_routing_rules": {
+    "primary_contact": null,
+    "primary_phone": "720-555-0133",
+    "backup_contact": null,
+    "backup_phone": "720-555-0178",
+    "transfer_timeout_seconds": 40,
+    "order": [],
+    "fallback": null,
+    "callback_promise_minutes": 15,
+    "special_instructions": []
+  },
+  "non_emergency_routing_rules": {
+    "description": null,
+    "collect": [
+      "name",
+      "callback number",
+      "issue description"
+    ],
+    "callback_promise": null
+  },
+  "call_transfer_rules": {
+    "timeout_seconds": 40,
+    "retries": null,
+    "fail_action": null
+  },
+  "caller_verification": null,
+  "integration_constraints": [
+    "No auto job creation — collect info only, manual entry required"
+  ],
+  "crm_systems": [
+    "Jobber",
+    "QuickBooks"
+  ],
+  "after_hours_flow_summary": null,
+  "office_hours_flow_summary": null,
+  "geographic_service_area": "denver metro and about 50 miles out",
+  "special_rules": [
+    "Flag 'potentially escalating' non-emergency situations for owner review"
+  ],
+  "questions_or_unknowns": [],
+  "notes": "Extracted via rule-based fallback. Set GROQ_API_KEY for accurate LLM extraction.",
+  "source": "onboarding_call",
+  "version": "v2",
+  "created_at": "2026-03-04T21:43:19.551788Z",
+  "resolved_in_onboarding": [
+    "Primary emergency phone number not found in transcript",
+    "Office address not provided (expected at onboarding)"
+  ],
+  "merge_conflicts": [
+    {
+      "field": "company_name",
+      "v1_value": "Summit Plumbing & Mechanical",
+      "v2_value": "Monday through Friday",
+      "resolution": "onboarding value applied"
+    },
+    {
+      "field": "emergency_routing_rules",
+      "v1_value": {
+        "primary_contact": null,
+        "primary_phone": null,
+        "backup_contact": null,
+        "backup_phone": null,
+        "transfer_timeout_seconds": null,
+        "order": [],
+        "fallback": null,
+        "callback_promise_minutes": null,
+        "special_instructions": []
+      },
+      "v2_value": {
+        "primary_contact": null,
+        "primary_phone": "720-555-0133",
+        "backup_contact": null,
+        "backup_phone": "720-555-0178",
+        "transfer_timeout_seconds": 40,
+        "order": [],
+        "fallback": null,
+        "callback_promise_minutes": 15,
+        "special_instructions": []
+      },
+      "resolution": "onboarding value applied"
+    },
+    {
+      "field": "call_transfer_rules",
+      "v1_value": {
+        "timeout_seconds": null,
+        "retries": null,
+        "fail_action": null
+      },
+      "v2_value": {
+        "timeout_seconds": 40,
+        "retries": null,
+        "fail_action": null
+      },
+      "resolution": "onboarding value applied"
+    }
+  ],
+  "updated_at": "2026-03-04T21:43:19.575157Z"
+}

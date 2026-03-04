@@ -1,0 +1,50 @@
+Demo Call Transcript - Arctic HVAC Solutions
+Date: 2024-01-20
+Duration: 16 minutes
+Participants: Clara Sales Rep, Dave Okonkwo (General Manager, Arctic HVAC Solutions)
+
+[Recording begins]
+
+Sales Rep: Hi Dave, thanks for making time. What does Arctic HVAC do?
+
+Dave: We're a commercial HVAC company out of Minneapolis. We service office buildings, hospitals, schools, some light industrial. Mostly maintenance contracts — we have about 200 contracted accounts — but also a good chunk of emergency repair work, especially in winter when something fails overnight.
+
+Sales Rep: Winter in Minneapolis — I imagine those emergency calls are intense.
+
+Dave: You have no idea. December, January, February — we'll get 10, 15 emergency calls in a single night when a cold snap hits. A heating system goes down in a school or a hospital, that's a genuine emergency. We've had pipes freeze and burst because response was slow.
+
+Sales Rep: So how do you define an emergency?
+
+Dave: Heating failure in a building when outside temps are below 32 degrees. Any refrigeration failure at a medical facility — hospitals, clinics, pharmacies. Complete cooling failure in a server room. Gas leak near HVAC equipment. Those are the big four.
+
+Sales Rep: And regular service calls?
+
+Dave: Scheduled maintenance, filter changes, minor repairs — those can wait for business hours. Anything that doesn't create an immediate risk to people or property.
+
+Sales Rep: What are your business hours?
+
+Dave: 7am to 5pm Central, Monday through Friday. Emergency line is 24/7.
+
+Sales Rep: Do you have a specific number for after-hours emergencies?
+
+Dave: Right now it rotates. We don't have a single static number — it changes weekly based on who's on call. That's actually part of the problem. Clara would need to somehow handle that.
+
+Sales Rep: Totally solvable — we can set that up in onboarding. Do you use any software for work orders?
+
+Dave: We use ServiceTrade. But honestly our office manager sets everything up manually — we've never trusted auto-creation.
+
+Sales Rep: Understandable. We can work with a manual review step. Let me show you how Clara handles a heating emergency call...
+
+[Demo — Clara handles a heating system failure call at 2am]
+
+Dave: The fact that it grabbed the building address and confirmed it was below freezing outside before deciding it's an emergency — that's smart. I wouldn't have expected that level of logic.
+
+Sales Rep: It's designed to match your routing rules exactly.
+
+Dave: I'm interested. We need to talk about the rotating on-call thing though — that's a wrinkle.
+
+Sales Rep: We'll work through it in onboarding. There are a few ways to handle rotating schedules.
+
+Dave: Good. Let's move forward.
+
+[Recording ends]

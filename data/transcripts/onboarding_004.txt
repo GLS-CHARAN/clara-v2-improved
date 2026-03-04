@@ -1,0 +1,86 @@
+Onboarding Call Transcript - Guardian Alarm & Security
+Account ID: ACC-004
+Date: 2024-01-30
+Participants: Clara Onboarding Specialist (Raj), Rachel Simmons (Owner), Tony Delgado (Monitoring Center Lead)
+
+[Recording begins]
+
+Raj: Hi Rachel, hi Tony. Ready to finalize Guardian's configuration?
+
+Rachel: Yes, let's get it done.
+
+Raj: Company name?
+
+Rachel: "Guardian Alarm and Security."
+
+Raj: Business hours — 8am to 6pm Mountain Time, Monday through Friday?
+
+Rachel: Correct. We're also open Saturday 9am to 2pm Mountain — I forgot to mention that in the demo.
+
+Raj: Great catch. So Monday through Friday 8am to 6pm, Saturday 9am to 2pm, all Mountain Time?
+
+Rachel: Exactly.
+
+Raj: Office address?
+
+Rachel: 4500 East Camelback Road, Suite 150, Phoenix, Arizona 85018.
+
+Raj: Emergency definitions — intruder or burglary in progress, smoke alarm activation, fire in or near the property. Anything to add?
+
+Tony: Add "caller reporting a carbon monoxide alarm activation." We get those and they're emergencies. Also "panic button triggered" — that means someone hit their personal emergency button and that is always top priority.
+
+Rachel: And if someone says they're being followed or feels unsafe at their property — that's a security emergency even without an alarm trigger.
+
+Raj: Updated: intruder or burglary in progress, smoke alarm activation, fire in or near property, CO alarm activation, panic button triggered, caller reporting they feel unsafe or are being followed. Confirmed?
+
+Rachel: Yes.
+
+Raj: For alarm activations — you mentioned a verification step. How exactly should Clara handle that?
+
+Tony: Clara should ask for the caller's account password or the last four digits of their account number. If they can verify, proceed normally. If they can't verify — still help them, but flag it as unverified in the log. Do not deny service to someone in a genuine emergency just because they can't remember a password.
+
+Rachel: Right — the verification is for false alarm prevention, not a barrier to help.
+
+Raj: So: ask for verification, proceed regardless, log if unverified. Got it.
+
+Raj: After-hours emergency routing — monitoring center at 602-555-0188?
+
+Tony: That's correct. I want to add — if the call is a panic button or a reported intruder, Clara should tell the caller to also call 911 immediately, before we even transfer. Don't wait. Tell them to call 911 first, then we'll transfer to our monitoring team.
+
+Raj: Important. Panic button or intruder: tell caller to call 911 immediately, then transfer to 602-555-0188.
+
+Rachel: Yes, that's exactly right.
+
+Raj: Backup if monitoring center doesn't answer?
+
+Tony: I'm the backup. 602-555-0217. That's my direct cell.
+
+Raj: Transfer timeout?
+
+Rachel: 20 seconds. Our monitoring center picks up fast — if they don't answer in 20 seconds something is wrong. Try Tony immediately after.
+
+Raj: 20 seconds primary, then Tony. Non-emergency after hours — you said sales inquiries and billing go to a message?
+
+Rachel: Yes. Collect name, number, what they need, and tell them we'll call back next business morning. For billing questions specifically, tell them they can also email billing@guardianalarmandsecurity.com.
+
+Raj: Got it. HubSpot integration — you wanted new lead info pushed there?
+
+Rachel: Yes. For any caller who mentions they want a quote or new system installation, push: name, number, what type of property, what they're looking for. That creates a lead in HubSpot automatically.
+
+Raj: HubSpot lead creation for new quote inquiries. Any other system?
+
+Rachel: No, just Bold Group for monitoring (no integration needed) and HubSpot.
+
+Raj: Greeting?
+
+Rachel: "Thank you for calling Guardian Alarm and Security." Then whatever Clara's standard opener is.
+
+Raj: Reading back full configuration...
+
+[Full readback — all items confirmed by Rachel and Tony]
+
+Raj: You'll be live within 3 business days.
+
+Rachel: Excellent. Thank you.
+
+[Recording ends]

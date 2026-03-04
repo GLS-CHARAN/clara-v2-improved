@@ -1,0 +1,50 @@
+Demo Call Transcript - ProTech Fire Protection
+Date: 2024-01-15
+Duration: 18 minutes
+Participants: Clara Sales Rep, Tom Becker (Owner, ProTech Fire Protection)
+
+[Recording begins]
+
+Sales Rep: Hi Tom, thanks for jumping on today. I'm excited to show you what Clara can do. Before I dive in, can you tell me a bit about ProTech?
+
+Tom: Sure. We're ProTech Fire Protection out of Columbus, Ohio. Been in business about 14 years. We do fire suppression systems, sprinkler installation and maintenance, fire extinguisher service, and alarm systems — mostly for commercial clients. Warehouses, restaurants, office parks, that kind of thing.
+
+Sales Rep: And what's the pain point that brought you to us?
+
+Tom: Honestly, it's the after-hours calls. We're getting hammered. Thirty, forty percent of our calls come in outside business hours, especially emergency stuff. My techs are waking up at 2am to answer calls that could be handled better — or at least triaged first. And we're losing non-emergency calls on weekends because nobody picks up, and those customers just go to a competitor.
+
+Sales Rep: What would you define as an emergency for your business?
+
+Tom: Anything actively happening right now. Sprinkler head discharge, fire alarm going off, suppression system activation. Active fires, obviously. Those need someone live immediately. We have a 15-minute response commitment for emergencies.
+
+Sales Rep: And something like a customer saying their extinguisher needs its annual inspection?
+
+Tom: Non-emergency. Leave a message, we'll call back next business day.
+
+Sales Rep: What are your current business hours?
+
+Tom: Monday through Friday, 8am to 5pm Eastern.
+
+Sales Rep: After hours for emergencies — how do you want that routed today?
+
+Tom: We run an on-call rotation. There's a primary on-call tech and a backup. Try primary first, then backup if no answer. If both fail, caller needs to know someone calls back in 15 minutes — that's our guarantee to customers.
+
+Sales Rep: Do you use any field service or scheduling software?
+
+Tom: Yeah, ServiceTrade. All our jobs go in there. But here's one thing — we never want sprinkler jobs auto-created. Our sprinkler coordinator has to review and approve those manually before anything gets scheduled. Other stuff — extinguisher service, alarm work, general inspections — those are fine to auto-create.
+
+Sales Rep: Got it, that's a critical rule. Let me make a note. Now let me show you how Clara would actually handle one of these calls...
+
+[Live demo interaction — Clara agent handles a simulated emergency call]
+
+Tom: Okay, that was smooth. It actually sounded like a real person. The way it handled the emergency question without panicking the caller — that's exactly what I need.
+
+Sales Rep: Glad it landed well. One more thing — do you have a website or any branding language you'd want Clara to use?
+
+Tom: Just keep it professional. "ProTech Fire Protection" is fine. Don't need anything fancy.
+
+Sales Rep: Perfect. If you move forward, we'd do an onboarding call to nail down the exact phone numbers, confirm routing logic, and get you live. Usually takes about a week.
+
+Tom: Let's do it. Send me the agreement.
+
+[Recording ends]
